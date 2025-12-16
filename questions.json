@@ -1,0 +1,265 @@
+{
+  "heading": "G6_Degree of adjectives",
+  "topics": [
+    {
+      "heading": "Degree of adjectives",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which sentence contains a positive adjective?"],
+    "options": [
+      { "text": "This exam is harder than the last one." },
+      { "text": "She is the smartest student in class." },
+      { "text": "The weather is nice today." },
+      { "text": "This is the most delicious cake." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which word is a superlative adjective?"],
+    "options": [
+      { "text": "fast" },
+      { "text": "faster" },
+      { "text": "fastest" },
+      { "text": "fastly" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Choose the correct form of the adjective to compare two items.<br>Between these two books, the second one is __________."],
+    "options": [
+      { "text": "goodest" },
+      { "text": "more good" },
+      { "text": "better" },
+      { "text": "best" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence shows proper comparison?"],
+    "options": [
+      { "text": "This pizza is tastier than that one." },
+      { "text": "This is the tastefullest pizza." },
+      { "text": "This pizza is the most tasty." },
+      { "text": "This pizza is tastyest." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which word is the positive form of an adjective in the sentence:<br>The sky looked clear and blue today."],
+    "options": [
+      { "text": "sky" },
+      { "text": "looked" },
+      { "text": "blue" },
+      { "text": "today" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Choose the correct comparative adjective for the sentence.<br>Her handwriting is __________ than her brother's."],
+    "options": [
+      { "text": "neat" },
+      { "text": "neater" },
+      { "text": "neatest" },
+      { "text": "more neatest" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which sentence contains a superlative adjective?"],
+    "options": [
+      { "text": "This sofa is more comfortable than the chair." },
+      { "text": "I found the most comfortable spot in the room." },
+      { "text": "The room is comfortable." },
+      { "text": "This seat is comfy." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Choose the correct positive adjective for the sentence.<br>The cake smelled __________ and fresh."],
+    "options": [
+      { "text": "best" },
+      { "text": "good" },
+      { "text": "better" },
+      { "text": "most good" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Select the most appropriate superlative adjective for the sentence.<br>Of all the animals at the zoo, the cheetah was the __________."],
+    "options": [
+      { "text": "faster" },
+      { "text": "fast" },
+      { "text": "fastest" },
+      { "text": "more fast" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Identify the correct comparative adjective in the sentence.<br>My backpack is __________ than yours."],
+    "options": [
+      { "text": "heavy" },
+      { "text": "heavied" },
+      { "text": "heavier" },
+      { "text": "heaviest" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which sentence uses a positive adjective?"],
+    "options": [
+      { "text": "The lake is deeper than before." },
+      { "text": "This is the coldest day of the year." },
+      { "text": "The soup is hot." },
+      { "text": "That mountain is taller than the one we climbed." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Identify the correct comparative form.<br>This math problem is __________ than the one we did yesterday."],
+    "options": [
+      { "text": "hard" },
+      { "text": "hardest" },
+      { "text": "harder" },
+      { "text": "more hard" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Choose the correct superlative adjective to complete the sentence.<br>Of all the teams in the tournament, ours was the __________."],
+    "options": [
+      { "text": "better" },
+      { "text": "best" },
+      { "text": "more good" },
+      { "text": "goodest" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which of the following is the correct comparative form?"],
+    "options": [
+      { "text": "funnier" },
+      { "text": "funnyer" },
+      { "text": "funier" },
+      { "text": "more funnyest" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Identify the correct superlative adjective in the sentence.<br>She wore the __________ dress at the party."],
+    "options": [
+      { "text": "more beautiful" },
+      { "text": "most beautiful" },
+      { "text": "beautifuller" },
+      { "text": "beautifulest" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Choose the correct comparative adjective.<br>That puzzle was __________ than I expected."],
+    "options": [
+      { "text": "hard" },
+      { "text": "harder" },
+      { "text": "hardest" },
+      { "text": "more hardest" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Which sentence uses a superlative adjective correctly?"],
+    "options": [
+      { "text": "This movie is more fun than the last one." },
+      { "text": "That was the most exciting match of all." },
+      { "text": "This book is better than that one." },
+      { "text": "She is funner than her sister." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["Which sentence contains a positive form of an adjective?"],
+    "options": [
+      { "text": "This task is the easiest of all." },
+      { "text": "Today’s weather is pleasant." },
+      { "text": "That was a worse outcome." },
+      { "text": "This trail is longer than the other." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which of the following is the correct superlative form of \"early\"?"],
+    "options": [
+      { "text": "earlier" },
+      { "text": "earliest" },
+      { "text": "more early" },
+      { "text": "most early" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["Identify the comparative adjective in the sentence.<br>He ran __________ than anyone else in the race."],
+    "options": [
+      { "text": "fast" },
+      { "text": "fastest" },
+      { "text": "more fast" },
+      { "text": "faster" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": ["What does the word resonance mean?"],
+    "options": [
+      { "text": "A weak and fading sound" },
+      { "text": "A deep, rich sound that continues to echo" },
+      { "text": "A high-pitched musical note" },
+      { "text": "A sudden burst of noise" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": ["Which sentence correctly uses the word premonition?"],
+    "options": [
+      { "text": "She had a premonition that something bad was about to happen." },
+      { "text": "The premonition of music filled the room." },
+      { "text": "He gave a premonition to his friend as a gift." },
+      { "text": "I painted a premonition on the wall." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": ["The word contemplative best describes a person who is ______."],
+    "options": [
+      { "text": "sleeping peacefully" },
+      { "text": "talking loudly" },
+      { "text": "thinking deeply and quietly" },
+      { "text": "moving quickly" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
